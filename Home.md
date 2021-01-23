@@ -1,6 +1,6 @@
 Welcome to the Metagenomics_Class wiki!
 # Introduction to Linux 
-## 1. To make a directory:-
+### 1. To make a directory:-
 ```bash
 $ mkdir FOLDER
 ```
