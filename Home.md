@@ -5,23 +5,34 @@ Welcome to the Metagenomics_Class wiki!
 $ mkdir FOLDER
 ```
 
-## 2. To make a file:-
+### 2. To make a file:-
+```bash
 $ touch FILE 
    for multiple files   
 $ touch FILE1 FILE2
+```
 
-3. cat:-
-Read  
+### 3. Read, Write, and Concatenate the files:-
+#### Read  
+```bash
 $ cat file_name
-write  
+```
+#### Write  
+```bash
 $ cat > file_name
-append  
+```
+#### Append  
+```bash
 $ cat >> file_name
-concatenate  
+```
+#### Concatenate  
+```bash
 $ cat FILE1 FLE2 > FILE3
-
-4. To remove a directory:-
+```
+### 4. To remove a directory:-
+```bash
 $  rm -r A
+```
 
 5. To remove a file:-
 $  rm A
