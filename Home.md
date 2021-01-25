@@ -8,7 +8,7 @@ $ mkdir FOLDER
 ### 2. To make a file:-
 ```bash
 $ touch FILE 
-   for multiple files   
+#for multiple files   
 $ touch FILE1 FILE2
 ```
 
