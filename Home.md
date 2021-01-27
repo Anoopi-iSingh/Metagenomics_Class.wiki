@@ -34,42 +34,67 @@ $ cat FILE1 FLE2 > FILE3
 $  rm -r A
 ```
 
-5. To remove a file:-
+### 5. To remove a file:-
+```bash
 $  rm A
+```
 
-6. To select a particular object from the file:-
+### 6. To select a particular object from the file:-
+```bash
 $  grep “>” file_name
+```
 
-7. To count a particular object from a file:-
+### 7. To count a particular object from a file:-
+```bash
 $  grep -c “>” file_name
+```
 
-8. Display a list->  
+### 8. Display a list->  
+```bash
 $ ls
+```
 
-9. Enter a directory -> 
+### 9. Enter a directory -> 
+```bash
 $ cd directory_name
+```
 
-10. Exit a directory-> 
+### 10. Exit a directory-> 
+```bash
 $ cd ..
+```
 
-11. To copy the contents of a file into anorther :-
+### 11. To copy the contents of a file into anorther :-
+```bash
 $  cp file1 file2 
+```
 
-12. To copy a file to a directory:-
+### 12. To copy a file to a directory:-
+``` bash
 $  cp file directory
+```
 
-13. To move files into directory:-
+### 13. To move files into directory:-
+``` bash
 $  mv File1 Folder1 
+```
 
-14. To rename file:-
+### 14. To rename file:-
+``` bash
 $  mv File1 File2
+```
 
-15. To see all the commands that have been run in the past
+### 15. To see all the commands that have been run in the past
+``` bash
 $ history
+```
 
-16.  To combine multiple commands using pipe:-
+### 16.  To combine multiple commands using pipe:-
+``` bash
 $  history | grep “>” | ls | wc -l
+```
 
-17. To count in a list:-
+### 17. To count in a list:-
+``` bash 
 $  ls | wc -l
-
+```
